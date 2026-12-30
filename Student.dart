@@ -1,7 +1,7 @@
 void main() {
-  String name = 'Hossein';
+  String name = 'AMINMAHDI';
   int age = 18;
-  double average = 17.5;
+  double average = 19.5;
 
   print('Name: $name');
   print('Age: $age');
